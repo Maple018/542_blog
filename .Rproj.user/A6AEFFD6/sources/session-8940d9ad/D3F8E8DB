@@ -1,0 +1,31 @@
+{
+    "id": "D3F8E8DB",
+    "path": "~/DSCI_542_lab2_mkcchoy/lab2.qmd",
+    "project_path": null,
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": true,
+    "created": 1768613283780.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "rmdVisualMode": "true",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "6181:5102.33349609375",
+        "rmdVisualWrapConfigured": "true",
+        "docOutlineVisible": "1",
+        "cursorPosition": "13,0",
+        "scrollLine": "243"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1768612968,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1768613297902,
+    "read_only": false,
+    "read_only_alternatives": []
+}
